@@ -1,14 +1,3 @@
-# AI Tools
-
-## Productivity Assistants
-
-| Tool | Description |
-| --- | --- |
-| Claude Desktop | Conversational AI that helps with writing, brainstorming, and knowledge tasks safely. |
-| Amazon Q | Generative AI assistant for enterprise knowledge, code, and AWS ecosystem tasks. |
-| Google Gemini for Workspace | AI assistance for Google Workspace and Cloud development (code, docs, workflows). |
-| Microsoft Copilot | Embedded AI that enhances Microsoft 365 apps for drafting, summarizing, and workflow automation. |
-
 ## Workplace and Knowledge Search
 
 | Tool | Description |
@@ -17,59 +6,4 @@
 | Amazon Kendra | Intelligent search across enterprise content sources with connectors and relevance tuning. |
 | Vertex AI Search | AI search and RAG over enterprise content with connectors and generative answers. |
 
-## Coding and Developer Tools
 
-| Tool | Description |
-| --- | --- |
-| Claude Code | Agentic coding tool that lives in your terminal and helps you turn ideas into code faster. |
-| Windsurf | Next-generation AI coding assistant / AI-powered IDE designed to help developers write, understand, refactor, and maintain codebases faster using deep code comprehension and agentic workflows. |
-| Gemini Code Assist / Antigravity / CLI | AI-powered assistance to help your development team build, deploy, and operate applications throughout software development. |
-| GitHub Copilot | AI pair programmer that suggests code, completes functions, and explains code in IDEs like VS Code and JetBrains. |
-
-## Data and Analytics Intelligence
-
-| Tool | Description |
-| --- | --- |
-| Amazon SageMaker | Managed ML platform to build, train, and deploy models end to end. |
-| Microsoft Fabric | Unified data and analytics platform for Lakehouse, BI, and real-time analytics. |
-
-## Speech, Language and Translation
-
-| Tool | Description |
-| --- | --- |
-| Cloud Speech API | ASR for real-time and batch transcription with domain adaptation. |
-| Amazon Transcribe | Automatic speech recognition for transcripts, call analytics, and captions. |
-| Sanas AI | Real-time speech "accent" equalization and clarity for global customer interactions. Already procured for project-specific needs. |
-| Amazon Polly | Natural-sounding speech synthesis in multiple languages and voices. |
-| Cloud Text-to-Speech API | Neural TTS with voice selection and SSML controls. |
-| Azure AI Translator | Real-time and batch machine translation across multiple languages with custom glossaries. |
-| Azure AI Content Safety | Detects and filters harmful or unsafe content across text and images to protect users and applications. |
-| Amazon Translate | Neural machine translation with custom terminology and batch workflows. |
-
-## Customer Experience and Personalization
-
-| Tool | Description |
-| --- | --- |
-| Amazon Personalize | Real-time personalized recommendations for products, content, and campaigns. |
-| Geocoding API | Converts addresses to geographic coordinates and vice versa for location services. |
-| Amazon Lex | Build chatbots and IVR systems with ASR and NLU, integrated with AWS services. |
-| Recommendations AI (Google) | ML-driven product and content recommendations at scale for retail and media. |
-
-## Vision, Image and Media Intelligence
-
-| Tool | Description |
-| --- | --- |
-| Amazon Rekognition | Image/video analysis for labels, faces, moderation, and text detection. |
-| Vertex AI Vision | Managed pipelines for image/video analytics with prebuilt models and tools. |
-| Google Cloud Vision API | Image analysis (labels, OCR, landmarks, moderation) via API. |
-| Azure Vision | Delivers innovative computer vision capabilities. Empowers apps to analyze images, read text, and detect faces using prebuilt image tagging. |
-
-## Document Intelligence (Understanding and OCR)
-
-Extract key fields and tables from PDFs, forms, and scans.
-
-| Tool | Description |
-| --- | --- |
-| Azure AI Document Intelligence | Extracts, classifies, and structures data from forms, invoices, IDs, and documents. |
-| Amazon Extract | Extracts structured data from scanned documents, forms, and tables. |
-| Cloud Document AI API | Reads, parses, and extracts data from documents at scale. |
