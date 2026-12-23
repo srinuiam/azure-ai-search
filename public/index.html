@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools Search</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <p class="eyebrow">Azure AI Search sample</p>
+        <h1>Explore AI tools</h1>
+        <p class="subtitle">Search an Azure AI Search index using full-text queries and category facets.</p>
+      </header>
+
+      <form id="search-form" class="search-form">
+        <label for="search-input">Search</label>
+        <div class="search-row">
+          <input id="search-input" name="q" type="search" placeholder="Try 'speech', 'coding', or 'OCR'" autocomplete="off">
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      <section class="layout">
+        <aside>
+          <h2>Category</h2>
+          <div id="facets" class="facets"></div>
+        </aside>
+        <section>
+          <p id="status" class="status" role="status"></p>
+          <div id="results" class="results"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
